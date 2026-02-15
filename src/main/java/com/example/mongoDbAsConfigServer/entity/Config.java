@@ -1,4 +1,4 @@
-package com.example.mongoAsConfigServer.entity;
+package com.example.mongoDbAsConfigServer.entity;
 
 
 import lombok.AllArgsConstructor;

@@ -1,6 +1,6 @@
-package com.example.mongoAsConfigServer.repository;
+package com.example.mongoDbAsConfigServer.repository;
 
-import com.example.mongoAsConfigServer.entity.Config;
+import com.example.mongoDbAsConfigServer.entity.Config;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.cloud.config.environment.Environment;
 import org.springframework.cloud.config.environment.PropertySource;

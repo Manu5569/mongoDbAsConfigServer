@@ -1,6 +1,6 @@
-package com.example.mongoAsConfigServer.repository;
+package com.example.mongoDbAsConfigServer.repository;
 
-import com.example.mongoAsConfigServer.entity.Config;
+import com.example.mongoDbAsConfigServer.entity.Config;
 import org.springframework.data.mongodb.repository.MongoRepository;
 import org.springframework.stereotype.Repository;
 

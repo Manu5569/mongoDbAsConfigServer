@@ -1,4 +1,4 @@
-package com.example.mongoAsConfigServer;
+package com.example.mongoDbAsConfigServer;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
