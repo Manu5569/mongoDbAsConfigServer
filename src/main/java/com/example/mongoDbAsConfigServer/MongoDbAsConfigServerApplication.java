@@ -12,4 +12,6 @@ public class MongoDbAsConfigServerApplication {
 		SpringApplication.run(MongoDbAsConfigServerApplication.class, args);
 	}
 
+
+
 }
